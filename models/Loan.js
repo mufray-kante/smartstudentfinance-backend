@@ -1,13 +1,13 @@
 import mongoose from "mongoose";
 
 const loanSchema = new mongoose.Schema({
-    fullName: { type: String, required: true },
-    studentId: { type: String, required: true },
-    loanAmount: { type: Number, required: true },
-    reason: { type: String, required: true },
-    createdAt: { type: Date, default: Date.now }
+  student: { type: mongoose.Schema.Types.ObjectId, ref: "User" },
+  fullName: { type: String, required: true },
+  studentId: { type: String, required: true },
+  loanAmount: { type: Number, required: true },
+  reason: { type: String, required: true },
+  status: { type: String, enum: ["Pending","Approved","Rejected"], default: "Pending" },
+  createdAt: { type: Date, default: Date.now }
 });
 
-const Loan = mongoose.model("Loan", loanSchema);
-
-export default Loan;
+export default mongoose.model("Loan", loanSchema);

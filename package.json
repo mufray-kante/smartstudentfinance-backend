@@ -1,7 +1,7 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "��#\u0000 \u0000s\u0000m\u0000a\u0000r\u0000t\u0000s\u0000t\u0000u\u0000d\u0000e\u0000n\u0000t\u0000f\u0000i\u0000n\u0000a\u0000n\u0000c\u0000e\u0000-\u0000b\u0000a\u0000c\u0000k\u0000e\u0000n\u0000d\u0000\r\u0000 \u0000#\u0000 \u0000s\u0000m\u0000a\u0000r\u0000t\u0000s\u0000t\u0000u\u0000d\u0000e\u0000n\u0000t\u0000f\u0000i\u0000n\u0000a\u0000n\u0000c\u0000e\u0000-\u0000b\u0000a\u0000c\u0000k\u0000e\u0000n\u0000d\u0000\r\u0000 \u0000",
   "main": "server.js",
   "type": "module",
   "scripts": {
@@ -12,11 +12,22 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "body-parser": "^2.2.0",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
     "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.19.2",
+    "nodemailer": "^7.0.10",
     "nodemon": "^3.1.10"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mufray-kante/smartstudentfinance-backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mufray-kante/smartstudentfinance-backend/issues"
+  },
+  "homepage": "https://github.com/mufray-kante/smartstudentfinance-backend#readme"
 }
